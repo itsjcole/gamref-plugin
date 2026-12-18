@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "gamref",
+  "displayName": "GamRef",
+  "version": "1.0.0",
+  "description": "Game UI reference and asset generation MCP — search 78,000+ real shipped game screens, inspect structured UI specs, and generate cohesive game UI asset kits.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Show me shop and HUD screens from top mobile strategy games and extract their design tokens",
+    "Audit my current game inventory screen against real shipped titles and redesign the layout",
+    "Plan and generate a cohesive fantasy RPG HUD button, panel, and icon kit using a GamRef reference"
+  ],
+  "author": {
+    "name": "GamRef",
+    "url": "https://gamref.com"
+  },
+  "homepage": "https://gamref.com/mcp",
+  "repository": "https://github.com/itsjcole/gamref-plugin",
+  "license": "MIT",
+  "keywords": [
+    "gamref",
+    "game-ui",
+    "game-dev",
+    "ui-design",
+    "hud",
+    "design-reference",
+    "screenshots",
+    "ui-spec",
+    "asset-generation",
+    "mobile-games",
+    "mcp"
+  ]
+}
